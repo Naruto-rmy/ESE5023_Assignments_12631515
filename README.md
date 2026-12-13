@@ -18,3 +18,8 @@ HW from Lijianghai（46/50）
 
 我更希望在你的pdf文档内看到你解决问题的思路，而不是你的代码
 
+
+Comments on HW5 from Yali （47/50）
+
+1.2  You don’t consider the impact of time step, which results in the 1987-1989  non-physical variation. (-2p)
+1.3 The same problem as in 1.2 is visible in the figure.(-1p)
